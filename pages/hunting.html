@@ -7,7 +7,7 @@
 <title>사냥터 | 광어 서버</title>
 <meta content="광어 서버 사냥터" name="description"/>
 <link href="../css/style.css" rel="stylesheet"/>
-</head>
+<link href="../css/gh-hunting.css" rel="stylesheet"/></head>
 <body>
 <header class="site-header">
 <a aria-label="광어 서버 홈" class="brand" href="../index.html">
@@ -37,59 +37,17 @@
 </div>
 <div class="nav-item has-dropdown">
 <a class="nav-link" href="../pages/items.html">아이템정보</a>
-<div class="dropdown-menu item-dropdown">
-<a href="../pages/item-weapon.html">무기</a>
-<div class="dropdown-subitem">
-<a class="submenu-trigger" href="../pages/item-armor.html">방어구 <span>›</span></a>
-<div class="submenu">
-<a href="../pages/item-armor-helmet.html">투구</a>
-<a href="../pages/item-armor-shirt.html">티셔츠</a>
-<a href="../pages/item-armor-armor.html">갑옷</a>
-<a href="../pages/item-armor-cloak.html">망토</a>
-<a href="../pages/item-armor-glove.html">장갑</a>
-<a href="../pages/item-armor-boots.html">부츠</a>
-<a href="../pages/item-armor-shield.html">방패</a>
-</div>
-</div>
-<div class="dropdown-subitem">
-<a class="submenu-trigger" href="../pages/item-accessory.html">악세서리 <span>›</span></a>
-<div class="submenu">
-<a href="../pages/item-accessory-ring.html">반지</a>
-<a href="../pages/item-accessory-necklace.html">목걸이</a>
-<a href="../pages/item-accessory-earring.html">귀걸이</a>
-<a href="../pages/item-accessory-belt.html">벨트</a>
-</div>
-</div>
-<a href="../pages/item-set.html">세트아이템</a>
-<div class="dropdown-subitem">
-<a class="submenu-trigger" href="../pages/item-doll.html">인형 <span>›</span></a>
-<div class="submenu">
-<a href="../pages/item-doll-stage1.html">1단계</a>
-<a href="../pages/item-doll-stage2.html">2단계</a>
-<a href="../pages/item-doll-stage3.html">3단계</a>
-<a href="../pages/item-doll-stage4.html">4단계</a>
-<a href="../pages/item-doll-stage5.html">5단계</a>
-<a href="../pages/item-doll-dragon.html">용 인형</a>
-<a href="../pages/item-doll-awakening.html">각성</a>
-<a href="../pages/item-doll-class.html">클래스 인형</a>
-<a href="../pages/item-doll-evolution.html">진화</a>
-</div>
-</div>
-<a href="../pages/item-skill.html">스킬</a>
-</div>
+<div class="dropdown-menu item-dropdown"><a href="../pages/item-class-prince.html">군주</a><a href="../pages/item-class-knight.html">기사</a><a href="../pages/item-class-darkelf.html">다크엘프</a><a href="../pages/item-class-mage.html">법사</a><a href="../pages/item-class-elf.html">요정</a><a href="../pages/item-doll.html">인형</a><a href="../pages/item-skill.html">스킬</a></div>
 </div>
 <div class="nav-item has-dropdown">
 <a class="nav-link active" href="../pages/hunting.html">사냥터</a>
-<div class="dropdown-menu">
-<a href="../pages/hunting-low.html">초급 사냥터</a>
-<a href="../pages/hunting-mid.html">중급 사냥터</a>
-<a href="../pages/hunting-high.html">상급 사냥터</a>
-</div>
+<div class="dropdown-menu"><a href="../pages/hunting-low.html">신규 던전</a><a href="../pages/hunting-mid.html">타임 던전</a><a href="../pages/hunting-high.html">상급 사냥터</a><a href="../pages/hunting-top.html">최상급 사냥터</a></div>
 </div>
 <div class="nav-item has-dropdown">
 <a class="nav-link" href="../pages/boss.html">보스정보</a>
 <div class="dropdown-menu">
 <a href="../pages/boss-field.html">필드보스</a>
+<a href="../pages/boss-dungeon.html">던전 보스</a>
 <a href="../pages/boss-raid.html">3대용 레이드</a>
 </div>
 </div>
@@ -97,15 +55,12 @@
 </nav>
 <a class="download-btn" href="../pages/download.html">게임 다운로드</a>
 </header>
-<main>
-<section class="page-content container">
-<div class="category-grid">
-<a class="category-card" href="hunting-low.html"><b>초급 사냥터</b><span>말하는섬 던전</span></a>
-<a class="category-card" href="hunting-mid.html"><b>중급 사냥터</b><span>사막 던전 (사던 4층) · 용의 계곡 던전 · 본토 던전 · 개미굴 · </span></a>
-<a class="category-card" href="hunting-high.html"><b>상급 사냥터</b><span>기란던전 4층 · 화룡의 둥지 · 얼음 던전 · 상하탑 (6층) · 잊혀진 섬</span></a>
-</div>
-</section>
-</main>
+<main><section class="gh-hunting"><h1>광어 서버 사냥터</h1><p class="gh-intro">사냥터 종류를 선택하면 해당 구역의 이미지, 등장 몬스터, 보스, 드롭 아이템 정보가 모두 펼쳐진 상태로 표시됩니다.</p><nav class="gh-category-links" aria-label="사냥터 종류">
+<a href="hunting-low.html"><span>신규 던전</span><small>1개 사냥터</small><b aria-hidden="true">›</b></a>
+<a href="hunting-mid.html"><span>타임 던전</span><small>4개 사냥터</small><b aria-hidden="true">›</b></a>
+<a href="hunting-high.html"><span>상급 사냥터</span><small>2개 사냥터</small><b aria-hidden="true">›</b></a>
+<a href="hunting-top.html"><span>최상급 사냥터</span><small>3개 사냥터</small><b aria-hidden="true">›</b></a>
+</nav></section></main>
 <footer class="footer">
 <div class="container footer-inner footer-simple">Copyright © 2026 광어 서버</div>
 </footer>
