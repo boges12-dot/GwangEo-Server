@@ -1,0 +1,11 @@
+/* Boss display only; original images and drop data unchanged. */
+.boss-drop-details > summary.boss-uniform-row {display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr) 24px;align-items:center;gap:12px;min-height:110px;box-sizing:border-box;padding:9px 14px;list-style:none;border:1px solid #d5e1eb;border-radius:8px;}
+.boss-uniform-row > img,.boss-uniform-row > .boss-image-empty {display:block;width:90px!important;height:90px!important;min-width:90px;max-width:90px;object-fit:contain;object-position:center;margin:0!important;box-sizing:border-box;}
+.boss-uniform-row > strong,.boss-uniform-row > .drop-count {text-align:center;min-width:0;overflow-wrap:anywhere;}
+.boss-uniform-row > strong {font-size:14px;}
+.boss-uniform-row:after {justify-self:end;}
+.guide-card > ul.boss-uniform-list {list-style:none;padding-left:0;}
+.field-boss-card.boss-drop-card {grid-template-columns:112px minmax(0,1fr);}
+.field-boss-card .field-boss-image {width:112px;height:112px;min-height:112px;box-sizing:border-box;align-self:start;}
+.field-boss-card .field-boss-image img {width:90px!important;height:90px!important;max-width:90px;max-height:90px;object-fit:contain;object-position:center;}
+@media(max-width:560px){.boss-drop-details > summary.boss-uniform-row{grid-template-columns:90px minmax(0,1fr) 24px;gap:8px;padding:8px;}.boss-uniform-row > img,.boss-uniform-row > .boss-image-empty{grid-row:1 / 3;}.boss-uniform-row > strong{grid-column:2;grid-row:1;}.boss-uniform-row > .drop-count{grid-column:2;grid-row:2;}.boss-uniform-row:after{grid-column:3;grid-row:1 / 3;}.field-boss-card.boss-drop-card{grid-template-columns:112px minmax(0,1fr);gap:10px;}}
