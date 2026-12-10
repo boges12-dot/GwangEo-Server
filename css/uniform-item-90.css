@@ -17,3 +17,8 @@ img[data-uniform-item-icon], img.uniform-90 {display:block!important;width:90px!
 .set-image-slot {min-height:130px!important;justify-content:flex-start!important;}
 .pages-skill td:first-child {width:110px!important;min-width:110px!important;vertical-align:middle!important;text-align:center!important;}
 @media(max-width:480px){.uniform-detail > .item-info-body,.uniform-variant-row > .uniform-variant-options{padding:8px!important}.class-item-variant > .uniform-variant-row{padding:8px!important;gap:8px!important}}
+
+/* Accordion: preserve the existing expanded layout. */
+.class-items-page .class-item-card:not(.is-open) > .class-item-detail { display: none !important; }
+.class-items-page .class-item-card { cursor: pointer; }
+.class-items-page .class-item-card:focus-visible { outline: 2px solid #0877f2; outline-offset: 2px; }
