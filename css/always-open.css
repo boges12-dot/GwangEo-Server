@@ -1,0 +1,12 @@
+
+/* Always visible item information */
+.item-info-card,.set-item-card,.class-item-card {cursor:default!important;}
+.item-info-card::after,.set-item-card::after,.class-item-card::after {content:none!important;display:none!important;}
+.class-item-card > .class-item-detail,.class-items-page .class-item-card:not(.is-open) > .class-item-detail {display:grid!important;}
+.item-info-card .item-info-body p,.set-item-card .set-note,.set-detail-card .set-note {display:block!important;}
+.set-item-card ul {display:grid!important;}
+.item-info-card img,.class-item-card img,.set-item-card img {display:block!important;visibility:visible!important;opacity:1!important;object-fit:contain;}
+.boss-uniform-row > img,.boss-uniform-row > .boss-image-empty,.boss-card img,.boss-image img {width:100px!important;height:100px!important;min-width:100px!important;max-width:100px!important;min-height:100px!important;max-height:100px!important;object-fit:contain!important;}
+.boss-drop-details > summary.boss-uniform-row {grid-template-columns:100px minmax(0,1fr) minmax(0,1fr) 24px!important;min-height:120px!important;}
+.quick-grid .quick-download {grid-column:1/-1;background:#e8f4ff;border-color:#8bbce7;color:#125a98;}
+@media(max-width:600px){.boss-drop-details > summary.boss-uniform-row {grid-template-columns:100px minmax(0,1fr) 24px!important;}}

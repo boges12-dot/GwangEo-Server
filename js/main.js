@@ -9,27 +9,9 @@ function setCard(card, open) {
   card.setAttribute('aria-expanded', String(open));
 }
 function closeOthers(current) {
-  cards.forEach(card => { if (card !== current) setCard(card, false); });
+
   details.forEach(detail => { if (detail !== current) detail.open = false; });
 }
-cards.forEach(card => {
-  card.setAttribute('tabindex', '0');
-  card.setAttribute('role', 'button');
-  setCard(card, false);
-  function activate() {
-    const open = !card.classList.contains('is-open');
-    if (open) closeOthers(card);
-    setCard(card, open);
-  }
-  card.addEventListener('click', event => {
-    if (event.target.closest('a, button, input, select, textarea')) return;
-    activate();
-  });
-  card.addEventListener('keydown', event => {
-    if (event.target !== card || !['Enter', ' '].includes(event.key)) return;
-    event.preventDefault(); activate();
-  });
-});
 details.forEach(detail => {
   detail.addEventListener('toggle', () => { if (detail.open) closeOthers(detail); });
   const summary = detail.querySelector('summary');
@@ -50,7 +32,7 @@ function openHash() {
   if (!target) return;
   const card = target.closest('.item-info-card, .set-item-card, .class-item-card');
   const detail = target.closest('details.boss-drop-details, details.skill-acc');
-  if (card) { closeOthers(card); setCard(card, true); }
+  if (card) { /* Item information is always visible. */ }
   else if (detail) { closeOthers(detail); detail.open = true; }
   else return;
   requestAnimationFrame(() => target.scrollIntoView({block: 'start'}));
