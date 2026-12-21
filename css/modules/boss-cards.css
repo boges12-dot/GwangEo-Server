@@ -7,7 +7,7 @@
 }
 .field-boss-card.boss-drop-card{
   display:grid;
-  grid-template-columns:170px minmax(0,1fr);
+  grid-template-columns:210px minmax(0,1fr);
   gap:18px;
   align-items:stretch;
   min-height:220px;
@@ -29,8 +29,8 @@
   background:linear-gradient(180deg,#0877f2,#0aa7ff);
 }
 .field-boss-card .field-boss-image{
-  width:170px;
-  min-height:184px;
+  width:210px;
+  min-height:210px;
   height:auto;
   margin:0;
   padding:10px;
@@ -50,7 +50,7 @@
   width:auto;
   height:auto;
   max-width:100%;
-  max-height:184px;
+  max-height:210px;
   object-fit:contain;
   object-position:center;
   border-radius:8px;

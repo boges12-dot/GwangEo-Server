@@ -1,0 +1,58 @@
+/* 광어 서버 사냥터 전용 스타일 */
+.gh-hunting{max-width:1180px;margin:0 auto;padding:30px 18px 64px;color:#132b45}.gh-hunting h1{font-size:clamp(1.65rem,3vw,2.35rem);margin:0 0 12px}.gh-intro{margin:0 0 24px;color:#4b6177;line-height:1.7}.gh-category-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px}.gh-category{display:block;background:#fff;border:1px solid #d7e5f4;border-radius:16px;padding:28px;text-decoration:none;color:#102f50;box-shadow:0 8px 20px #174c7a10;transition:transform .15s}.gh-category:hover{transform:translateY(-3px);border-color:#79afe6}.gh-category h2{margin:0 0 12px;font-size:1.3rem}.gh-category p{margin:0;color:#54708b}.gh-back{display:inline-block;margin-bottom:20px;color:#215c99}.gh-jump{display:flex;gap:9px;flex-wrap:wrap;margin:0 0 25px}.gh-jump a{border-radius:30px;padding:8px 13px;background:#e8f3ff;color:#154e86;text-decoration:none;font-size:.92rem}.gh-dungeon-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,350px),1fr));gap:20px}.gh-dungeon{background:#fff;border:1px solid #d9e6f3;border-radius:16px;overflow:hidden;box-shadow:0 7px 22px #1c4d7610;scroll-margin-top:20px}.gh-dungeon>h2{background:#e9f4ff;padding:17px 20px;margin:0;font-size:1.22rem;color:#153f6b}.gh-dungeon-body{padding:18px 20px}.gh-dungeon h3{font-size:1rem;margin:0 0 10px;color:#174d7f}.gh-dungeon section{margin-bottom:20px}.gh-dungeon section:last-child{margin-bottom:0}.gh-dungeon ul{margin:0;padding-left:20px;line-height:1.9}.gh-boss{border-top:1px solid #e5edf5;padding-top:15px}.gh-boss li{font-weight:700;color:#8b3b19}.gh-drop{border-top:1px solid #e5edf5;padding-top:15px}.gh-drop p{background:#f4f7fa;color:#687b8b;padding:13px;border-radius:8px;margin:0}@media(max-width:600px){.gh-hunting{padding:22px 12px 45px}.gh-dungeon-body{padding:15px}.gh-category{padding:22px}}
+/* 사냥터 드롭 아이템 목록 */
+.gh-drop-items{list-style:none;margin:12px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.gh-drop-items li{padding:7px 11px;border:1px solid #bfd8e6;border-radius:8px;background:#f2f9fd;color:#193f55;font-size:.92rem;line-height:1.45;overflow-wrap:anywhere}
+
+/* 기란 던전 층별 이미지 */
+.gh-floor-gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;padding:18px 20px 0}.gh-floor-gallery figure{margin:0;overflow:hidden;border:1px solid #d9e6f3;border-radius:10px;background:#f2f9fd}.gh-floor-gallery img{display:block;width:100%;height:auto}.gh-floor-gallery figcaption{padding:9px;text-align:center;font-weight:700;color:#153f6b}@media(max-width:600px){.gh-floor-gallery{grid-template-columns:1fr;padding:15px 15px 0}}
+
+/* Giran gallery: compact centered layout */
+.gh-floor-gallery{box-sizing:border-box;width:75%;margin-inline:auto}
+@media(max-width:600px){.gh-floor-gallery{width:90%}}
+
+/* 악마왕의 영토 단일 이미지 */
+.gh-floor-gallery.gh-single-gallery{grid-template-columns:minmax(0,1fr);max-width:600px}
+
+
+/* 2026-11-25: clickable hunting navigation and compact inline monster rows */
+.gh-category-grid { display:block; }
+.gh-category-links { display:flex; flex-direction:column; border-top:1px solid #d7e5f4; }
+.gh-category-links a { display:flex; align-items:center; gap:14px; min-height:54px; padding:12px 8px; border-bottom:1px solid #d7e5f4; color:#153f6b; text-decoration:none; background:transparent; }
+.gh-category-links a:hover,.gh-category-links a:focus-visible { background:#f1f7fd; color:#0877c9; outline-offset:2px; }
+.gh-category-links a span { font-weight:800; }
+.gh-category-links a small { margin-left:auto; color:#71859a; }
+.gh-category-links a b { font-size:1.5rem; line-height:1; color:#6b88a4; }
+.gh-dungeon-grid { display:block; }
+.gh-dungeon { margin:0 0 12px; border:0; border-bottom:1px solid #d9e6f3; border-radius:0; box-shadow:none; overflow:visible; background:transparent; }
+.gh-dungeon > summary { display:flex; align-items:center; justify-content:space-between; gap:12px; padding:15px 8px; cursor:pointer; list-style:none; color:#153f6b; font-size:1.12rem; font-weight:800; border-top:1px solid #d9e6f3; }
+.gh-dungeon > summary::-webkit-details-marker { display:none; }
+.gh-dungeon > summary::after { content:'＋'; color:#2878b8; font-size:1.2rem; font-weight:500; }
+.gh-dungeon[open] > summary::after { content:'−'; }
+.gh-dungeon > summary:hover,.gh-dungeon > summary:focus-visible { color:#0877c9; background:#f3f8fd; outline-offset:2px; }
+.gh-dungeon .gh-floor-gallery { padding-top:12px; }
+.gh-dungeon .gh-dungeon-body { padding:18px 8px 22px; }
+.gh-monsters { display:flex; flex-wrap:wrap; align-items:center; gap:4px 0; list-style:none; margin:0; padding:0 !important; line-height:1.8 !important; }
+.gh-monsters li { display:inline; margin:0; padding:0; color:#183b59; white-space:normal; }
+.gh-monsters li:not(:last-child)::after { content:' · '; color:#8ba0b4; padding:0 5px; }
+@media(max-width:600px) {
+  .gh-category-links a { min-height:50px; }
+  .gh-dungeon > summary { padding:14px 5px; }
+  .gh-dungeon .gh-dungeon-body { padding:14px 5px 18px; }
+  .gh-monsters { line-height:1.75 !important; }
+}
+
+
+/* 2026-11-25: always-visible hunting information (no accordion/click-to-open) */
+.gh-dungeon { display:block; margin:0 0 28px; padding:0 0 26px; border:0; border-bottom:2px solid #d9e6f3; border-radius:0; box-shadow:none; overflow:visible; background:transparent; scroll-margin-top:20px; }
+.gh-dungeon-title { display:block; margin:0; padding:15px 18px; border-left:5px solid #2878b8; background:#e9f4ff; color:#153f6b; font-size:1.2rem; font-weight:800; }
+.gh-dungeon .gh-floor-gallery { padding-top:16px; }
+.gh-dungeon .gh-dungeon-body { padding:18px 8px 8px; }
+.gh-dungeon .gh-dungeon-body > section { margin-bottom:20px; }
+.gh-dungeon .gh-dungeon-body > section:last-child { margin-bottom:0; }
+@media(max-width:600px) { .gh-dungeon { margin-bottom:22px; padding-bottom:20px; } .gh-dungeon-title { padding:13px 12px; } .gh-dungeon .gh-dungeon-body { padding:15px 5px 5px; } }
+
+/* Cross-links: hunting drops, item details and bosses */
+.linked-drop-item,.linked-boss-name{color:inherit;text-decoration:underline;text-decoration-color:rgba(80,150,220,.55);text-underline-offset:3px;cursor:pointer}
+.linked-drop-item:hover,.linked-boss-name:hover{color:#2684d9;text-decoration-color:currentColor}
+.class-item-card[id]{scroll-margin-top:100px}

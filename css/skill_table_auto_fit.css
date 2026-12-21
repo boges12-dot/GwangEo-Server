@@ -43,7 +43,7 @@
 /* Column sizing */
 .pages-skill th:nth-child(1),
 .pages-skill td:nth-child(1){
-  width: 100px;               /* 이미지(90x90)+패딩 */
+  width: 140px;               /* 이미지(120x120)+패딩 */
   text-align: center;
   vertical-align: middle;
 }
@@ -76,8 +76,8 @@
 .pages-skill .skill-icon,
 .pages-skill img.skill-icon,
 .pages-skill td:nth-child(1) img{
-  width: 90px;
-  height: 90px;
+  width: 120px;
+  height: 120px;
   object-fit: cover;
   display: inline-block;
 }
