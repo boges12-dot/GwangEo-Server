@@ -8,3 +8,31 @@
 @import url("modules/class-items.css?v=20261126");
 
 @import url("modules/ocean-theme.css");
+
+:root{--gw-header:80px}
+main .gh-dungeon[id],main details.boss-drop-details[id],main .class-item-card[id],main #find{scroll-margin-top:calc(var(--gw-header) + 18px)!important}
+.site-header .nav-link.gw-search{color:#0566bc}
+.site-header .gw-search svg{width:16px;height:16px;margin-right:5px;flex:none}
+@media(min-width:901px) and (max-width:1260px){
+ .site-header{padding-inline:16px!important}
+ .site-header .nav .nav-link{font-size:14px!important;padding-inline:8px!important}
+ .site-header .brand-sub{display:none}
+}
+@media(max-width:900px){
+ .menu-open .site-header .nav{max-height:calc(100vh - 102px);max-height:calc(100dvh - 102px);overflow-y:auto;overscroll-behavior:contain}
+ .site-header .nav .gw-search{order:-1;background:#edf7ff}
+}
+
+@media(max-width:1020px){
+ .site-header{display:flex!important;align-items:center;justify-content:space-between;flex-wrap:nowrap!important;gap:8px!important;min-height:68px;height:auto!important;padding:10px 16px!important}
+ .site-header .menu-toggle{display:block!important;margin-left:auto;min-width:42px;min-height:42px}
+ .site-header .nav{display:none!important}
+ .menu-open .site-header .nav{display:flex!important;position:absolute;top:100%;left:0;right:0;width:100%;box-sizing:border-box;flex-direction:column;align-items:stretch;justify-content:flex-start;gap:0;max-height:calc(100dvh - 95px);overflow-y:auto;overscroll-behavior:contain;background:white;padding:8px 16px 22px;box-shadow:0 10px 18px #17345a22}
+ .site-header .nav .nav-item{display:block;height:auto;flex:none}
+ .site-header .nav .nav-link{display:flex;height:44px;justify-content:flex-start;align-items:center;padding:0 10px!important;flex:none;font-size:15px!important;border-bottom:1px solid #dbeafa}
+ .site-header .nav .dropdown-menu{display:flex!important;flex-wrap:wrap;position:static!important;min-width:0;width:auto;box-shadow:none;border:none;opacity:1;visibility:visible;transform:none;pointer-events:auto;padding:0 6px}
+ .site-header .nav .dropdown-menu a{display:block;width:auto;padding:9px 8px;font-size:14px}
+ .site-header .nav .gw-search{order:-2;background:#edf7ff}
+ .site-header .nav .nav-link[href$="item-skill.html"]{order:-1}
+}
+@media(max-width:365px){.site-header .brand-sub{display:none}}
