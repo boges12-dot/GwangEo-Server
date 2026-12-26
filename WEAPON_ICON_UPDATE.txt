@@ -1,0 +1,8 @@
+신규 무기 아이콘 적용 내역
+
+1. 파멸의 검 - 군주 전용 - ruin_sword_2747.webp (원본 2747.webp)
+2. 멸화의 대검 - 기사 - melhwa_greatsword_2749.webp (원본 2749.webp)
+3. 심연의 지팡이 - 마법사 - abyss_staff_2755.webp (원본 2755.webp)
+4. 천궁의 장궁 - 요정 - sky_longbow_2759.webp (원본 2759.webp)
+
+모든 원본 아이콘은 32x32 RGBA WebP이며 투명 배경을 유지했습니다.
