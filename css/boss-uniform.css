@@ -18,3 +18,24 @@
 .boss-drop-more{display:inline-flex;align-items:center;justify-content:center;gap:6px;margin:10px 0 4px;padding:9px 16px;border:1px solid #b9d8f5;border-radius:8px;background:#f0f8ff;color:#0877f2;font-size:14px;font-weight:900;cursor:pointer;transition:background .18s ease,transform .18s ease;}
 .boss-drop-more:hover{background:#e1f1ff;transform:translateY(-1px);}
 .boss-drop-more:focus-visible{outline:3px solid rgba(8,119,242,.28);outline-offset:2px;}
+
+
+/* Server monster_drop chance labels */
+.boss-drop-list li .drop-rate-detail{
+  display:inline-block;
+  margin-left:7px;
+  color:#52677d;
+  font-size:.82em;
+  line-height:1.5;
+  font-weight:600;
+}
+.boss-drop-list li .drop-rate-unknown{
+  color:#9a6a32;
+}
+@media(max-width:700px){
+  .boss-drop-list li .drop-rate-detail{
+    display:block;
+    margin:2px 0 0 0;
+    font-size:.8em;
+  }
+}
