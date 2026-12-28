@@ -1,0 +1,22 @@
+/* Event shop page */
+.gw-event-shop{margin:22px 0 36px}
+.gw-event-shop-head{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:22px 24px;border-radius:14px;background:linear-gradient(120deg,#173b5d,#245f8e);color:#fff}
+.gw-event-kicker{display:block;margin-bottom:5px;color:#c8def1;font-size:11px;font-weight:800;letter-spacing:1.2px}
+.gw-event-shop-head h2{margin:0;color:#fff;font-size:25px}
+.gw-event-hours{display:flex;flex-direction:column;gap:4px;text-align:right}
+.gw-event-hours span{color:#d7e8f6;font-size:13px}
+.gw-event-hours strong{color:#ffe0a0;font-size:18px}
+.gw-event-unit{margin:14px 2px 20px;padding:13px 16px;border-left:4px solid #d5a34e;border-radius:6px;background:#fff8e9;color:#624b25;font-size:15px}
+.gw-event-unit strong{color:#9a6410}
+.gw-event-week{margin:20px 0;padding:20px;border:1px solid #dce6ef;border-radius:13px;background:#fff}
+.gw-event-week h3{display:flex;align-items:center;gap:10px;margin:0 0 14px;color:#173b5d;font-size:21px}
+.gw-event-week h3 span{padding:5px 8px;border-radius:5px;background:#eaf3fb;color:#1768ad;font-size:11px;letter-spacing:.5px}
+.gw-event-table-wrap{overflow-x:auto}
+.gw-event-table{width:100%;border-collapse:collapse;font-size:15px}
+.gw-event-table th{padding:12px 14px;background:#f1f6fa;color:#38536b;text-align:left;font-size:13px}
+.gw-event-table th:last-child,.gw-event-table td:last-child{width:145px;text-align:right;white-space:nowrap}
+.gw-event-table td{padding:11px 14px;border-bottom:1px solid #edf1f5;color:#304b63}
+.gw-event-table tr:last-child td{border-bottom:0}
+.gw-event-table td:last-child{color:#075eaa;font-weight:800}
+.gw-event-footnote{margin:12px 3px;color:#728397;font-size:13px}
+@media(max-width:600px){.gw-event-shop-head{align-items:flex-start;flex-direction:column;padding:19px}.gw-event-shop-head h2{font-size:22px}.gw-event-hours{text-align:left}.gw-event-week{padding:14px 11px}.gw-event-week h3{font-size:18px}.gw-event-table{font-size:14px}.gw-event-table td,.gw-event-table th{padding:10px 9px}.gw-event-table th:last-child,.gw-event-table td:last-child{width:105px}}

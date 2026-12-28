@@ -1,0 +1,21 @@
+/* Compact unified growth and class guide */
+.gw-growth-list{counter-reset:grow;list-style:none;margin:0;padding:0}
+.gw-growth-list li{position:relative;padding:15px 12px 15px 48px;border-bottom:1px solid #e7edf2;counter-increment:grow}
+.gw-growth-list li:before{content:counter(grow);position:absolute;left:5px;top:15px;display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eaf3fb;color:#1768ad;font-weight:800}
+.gw-growth-list li strong{display:block;color:#173b5d;font-size:17px}
+.gw-growth-list li p{margin:5px 0;color:#52687c;font-size:15px;line-height:1.7}
+.gw-growth-list li a{color:#1768ad;font-size:14px;font-weight:700;text-decoration:none}
+.gw-growth-note{margin-top:18px;padding:15px 17px;border-left:4px solid #1768ad;border-radius:7px;background:#f2f7fc}
+.gw-growth-note strong{color:#17466c}.gw-growth-note p{margin:5px 0 0;color:#52687c;line-height:1.7}
+.gw-class-simple{max-width:900px;margin:22px auto}
+.gw-class-tabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px;margin-bottom:12px}
+.gw-class-tabs button{padding:13px 8px;border:1px solid #d8e3ed;border-radius:9px;background:#f5f8fb;color:#31516d;font:inherit;font-weight:800;cursor:pointer}
+.gw-class-tabs button[aria-selected="true"]{border-color:#1768ad;background:#1768ad;color:#fff}
+.gw-class-panel{padding:24px;border:1px solid #dbe5ee;border-radius:12px;background:#fff}
+.gw-class-panel>small{color:#1768ad;font-weight:800}
+.gw-class-panel h2{margin:8px 0;color:#173b5d;font-size:25px}
+.gw-class-panel p{margin:0;color:#52687c;font-size:16px;line-height:1.8}
+.gw-class-links{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}
+.gw-class-links a{padding:10px 14px;border-radius:8px;background:#edf4fa;color:#1768ad;font-size:14px;font-weight:800;text-decoration:none}
+.gw-class-note{max-width:900px;margin:12px auto 30px;padding:12px 15px;border-radius:8px;background:#fff8e9;color:#76551b;font-size:14px;line-height:1.7}
+@media(max-width:600px){.gw-class-tabs{gap:5px}.gw-class-tabs button{padding:11px 4px;font-size:14px}.gw-class-panel{padding:18px}.gw-growth-list li{padding-right:2px}.gw-growth-list li strong{font-size:16px}}
