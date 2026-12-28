@@ -25,3 +25,12 @@
 .download-success .download-icon{background:#def5e7;color:#217a49}.download-success h2{color:#216b43}
 .download-neutral{background:#f7f9fc;border-color:#dce4ed}.download-contact-link{display:inline-block;margin-top:10px;color:#075eb7;font-weight:800;text-decoration:none}
 @media(max-width:650px){.download-page{padding:0 12px}.download-panel{padding:16px;margin:12px 0}.download-options{grid-template-columns:1fr}.download-panel h2{font-size:18px}.download-panel-heading{gap:10px}.download-icon{width:34px;height:34px}}
+
+/* Make the future download destinations unmistakable */
+.download-options{margin:20px 0 12px;gap:14px}
+.download-option-placeholder{min-height:118px;align-items:center;text-align:center;border:2px dashed #76a9dc;background:linear-gradient(135deg,#075eb7,#0b78d1);box-shadow:0 5px 14px rgba(7,94,183,.16)}
+.download-option-placeholder strong{font-size:19px;letter-spacing:-.3px}
+.download-option-kicker{font-size:11px!important;font-weight:900;letter-spacing:1.6px;color:#cce5ff!important}
+.download-option-status{display:inline-block;margin-top:2px;padding:5px 12px;border-radius:20px;background:rgba(255,255,255,.16);color:#fff!important;font-weight:700}
+.download-link-help{margin:12px 0 0!important;padding:12px 15px;border-radius:10px;background:#eef6ff;border:1px solid #c9def4;color:#174d7d!important;font-size:14px}
+.download-link-help strong{color:#075eb7}

@@ -94,3 +94,7 @@
 @media(min-width:1021px){.site-header{grid-template-columns:minmax(0,1fr) max-content minmax(0,1fr);grid-template-rows:auto}.site-header>.nav{grid-column:2;grid-row:1;justify-self:center}.site-header .nav .nav-link{padding-inline:clamp(5px,.65vw,12px)!important}.site-header .nav-item{height:68px}.site-header .dropdown-menu{top:100%}}
 @media(min-width:761px) and (max-width:1020px){.site-header .dropdown-menu{top:100%}}
 @media(max-width:760px){.menu-open .site-header .nav{max-width:none!important;width:100%!important}.site-header .nav-item:focus-within .dropdown-menu{transform:none}}
+
+/* Homepage client download shortcut */
+.gwQuick a.gwDownloadQuick{background:#075eb7!important;color:#fff!important;border-color:#075eb7!important;font-weight:800;box-shadow:0 5px 14px rgba(7,94,183,.2)}
+.gwQuick a.gwDownloadQuick:hover{background:#064f99!important;transform:translateY(-1px)}

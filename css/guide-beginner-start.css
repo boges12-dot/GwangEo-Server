@@ -1,0 +1,21 @@
+/* 신규 유저 시작 가이드 */
+.beginner-start{max-width:100%;padding:clamp(18px,3vw,30px)}
+.beginner-intro{color:#53677d;line-height:1.8}
+.beginner-step{margin:22px 0;padding:22px;border:1px solid #dce7f2;border-radius:14px;background:#fff}
+.beginner-step-heading{display:flex;align-items:flex-start;gap:14px;margin-bottom:14px}
+.beginner-step-number{display:grid;place-items:center;flex:none;width:42px;height:42px;border-radius:12px;background:#075eb7;color:#fff;font-size:17px;font-weight:900}
+.beginner-step h3{margin:0 0 5px;color:#173b60;font-size:20px}
+.beginner-step-heading p{margin:0;color:#61758a}
+.beginner-step ol{padding-left:24px;line-height:1.9;color:#344b63}
+.beginner-important{padding:13px 16px;border-radius:10px;background:#fff3dc;border:1px solid #f0d49b;color:#80520e;line-height:1.7}
+.beginner-guide-image{margin:18px auto 8px;max-width:760px;text-align:center}
+.beginner-guide-image img{display:block;width:100%;height:auto;border:1px solid #d8e2ec;border-radius:10px}
+.beginner-guide-image figcaption{margin-top:8px;color:#718196;font-size:13px}
+.beginner-class-list{display:flex;flex-wrap:wrap;gap:9px;margin:12px 0 16px}
+.beginner-class-list span{padding:9px 18px;border-radius:9px;background:#eaf3ff;border:1px solid #c8ddf5;color:#145b9d;font-weight:800}
+.beginner-note{margin-top:16px;padding:15px 17px;border-radius:11px;background:#edf6ff;border-left:4px solid #2475bd;color:#244e75}
+.beginner-note strong{color:#075eb7}.beginner-note p{margin:6px 0 0;line-height:1.75}
+@media(max-width:640px){.beginner-step{padding:16px;margin:16px 0}.beginner-step h3{font-size:18px}.beginner-class-list span{flex:1;text-align:center;padding:9px 8px}}
+
+.beginner-guide-image-compact{max-width:420px}
+.beginner-guide-image-compact img{image-rendering:auto}
