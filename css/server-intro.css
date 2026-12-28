@@ -1,0 +1,22 @@
+/* Server introduction v3.1 - readable content layout */
+.ge-about-hero{padding:28px 30px;margin:20px 0 28px;border-radius:15px;background:linear-gradient(125deg,#12385f,#176db0);color:#fff}
+.ge-about-eyebrow{display:block;margin-bottom:10px;color:#cfe6ff;font-size:12px;font-weight:900;letter-spacing:1.2px}
+.ge-about-hero h2{margin:0 0 9px;color:#fff;font-size:29px;line-height:1.4}
+.ge-about-hero .ge-about-tagline{margin:0 0 15px;color:#ffe6a6;font-size:19px;font-weight:850}
+.ge-about-hero p:not(.ge-about-tagline){max-width:900px;margin:8px 0;color:#edf6ff;font-size:16px;line-height:1.85}
+.ge-about-section{margin:28px 0}
+.ge-about-section>h2{margin:0 0 16px;color:#173b60;font-size:25px}
+.ge-about-feature-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+.ge-about-card{padding:22px;border:1px solid #dce6ef;border-radius:13px;background:#fff;box-shadow:0 3px 12px rgba(19,54,86,.045)}
+.ge-about-icon{display:inline-grid;place-items:center;width:44px;height:44px;margin-bottom:10px;border-radius:10px;background:#eaf3fc;font-size:23px}
+.ge-about-card h3{margin:0 0 9px;color:#173b60;font-size:20px;line-height:1.45}
+.ge-about-card p{margin:0;color:#455f78;font-size:16px;line-height:1.8}
+.ge-about-time{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px;margin-top:15px;padding:14px 16px;border-radius:9px;background:#edf5fd}
+.ge-about-time span{color:#375775;font-size:15px;font-weight:750}
+.ge-about-time strong{color:#075eb7;font-size:23px;white-space:nowrap}
+.ge-about-ending{margin:28px 0 12px;padding:28px 24px;text-align:center;border:1px solid #d6e6f5;border-radius:14px;background:#f3f8fe}
+.ge-about-ending h2{margin:0 0 10px;color:#173b60;font-size:24px;line-height:1.5}
+.ge-about-ending p{margin:7px 0;color:#526b84;font-size:16px;line-height:1.7}
+.ge-about-ending strong{display:block;margin:12px 0;color:#075eb7;font-size:18px;line-height:1.6}
+@media(max-width:760px){.ge-about-feature-grid{grid-template-columns:1fr}.ge-about-hero{padding:23px 20px}.ge-about-hero h2{font-size:24px}.ge-about-hero .ge-about-tagline{font-size:17px}.ge-about-card{padding:19px}.ge-about-card h3{font-size:19px}.ge-about-card p{font-size:15px}.ge-about-section>h2{font-size:22px}}
+@media(max-width:480px){.ge-about-time{align-items:flex-start;flex-direction:column}.ge-about-time strong{font-size:22px}.ge-about-ending{padding:22px 17px}.ge-about-ending h2{font-size:21px}}

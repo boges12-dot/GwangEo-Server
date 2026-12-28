@@ -1,0 +1,63 @@
+
+/* Homepage refresh v3.2: preserve the existing hero banner dimensions and artwork. */
+.gwHomeRefresh{margin-top:22px}
+.gwHomeRefresh>.gwCover{margin:0}
+.gwHomeRefresh>.gwCover img{width:100%;display:block;border-radius:20px 20px 0 0;max-height:360px;object-fit:cover}
+.gwHomePanel{margin:18px 0 0;border:1px solid #d7e3ee;border-radius:15px;background:#fff;overflow:hidden;box-shadow:0 4px 16px rgba(17,55,88,.045)}
+.gwHomePanelHead{padding:17px 20px;border-bottom:1px solid #e3ebf2}
+.gwHomePanelHead h2{margin:0;color:#173b5d;font-size:21px;line-height:1.4}
+.gwHomePanelHead h2:before{content:"";display:inline-block;width:3px;height:19px;margin:0 11px 0 0;border-radius:3px;background:#1768ad;vertical-align:-3px}
+.gwHomePanelHead p{margin:5px 0 0 14px;color:#687d90;font-size:14px}
+.gwServerInfoGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));padding:17px 10px 13px}
+.gwServerInfoItem{min-width:0;padding:3px 17px;border-right:1px solid #e3ebf2}
+.gwServerInfoItem:last-child{border-right:0}
+.gwServerInfoItem span,.gwServerContact>span{display:block;margin-bottom:7px;color:#728397;font-size:13px}
+.gwServerInfoItem strong{display:block;color:#193b5b;font-size:17px;line-height:1.45;overflow-wrap:anywhere}
+.gwServerInfoItem .gwStatusOff{color:#c44545}
+.gwStatusOff i{display:inline-block;width:8px;height:8px;margin:0 5px 2px 0;border-radius:50%;background:#d34d4d}
+.gwServerContact{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 20px;border-top:1px solid #edf1f5;background:#f8fbfe}
+.gwServerContact>span{margin:0}
+.gwServerContact a,.gwHomeNewsHead>a{color:#075eaa;font-size:14px;font-weight:800;text-decoration:none}
+.gwServerContact a b,.gwHomeNewsHead>a b{padding-left:5px;font-size:20px;vertical-align:-1px}
+.gwHomeContentGrid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:13px;padding:15px}
+.gwHomeContentCard{position:relative;display:block;min-width:0;overflow:hidden;aspect-ratio:1.14/1;border:1px solid #d8e1e9;border-radius:11px;background:#1d2b38;text-decoration:none;isolation:isolate}
+.gwHomeContentCard:after{content:"";position:absolute;inset:25% 0 0;background:linear-gradient(180deg,rgba(8,17,27,0) 0%,rgba(8,17,27,.88) 100%);z-index:0}
+.gwHomeContentCard img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .25s ease;filter:saturate(.88)}
+.gwHomeContentCard:hover img{transform:scale(1.045)}
+.gwHomeContentCaption{position:absolute;z-index:1;left:0;right:0;bottom:0;display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:end;gap:2px 8px;padding:14px 14px 13px;color:#fff}
+.gwHomeContentCaption strong{grid-column:1;font-size:18px;line-height:1.35;letter-spacing:-.025em}
+.gwHomeContentCaption small{grid-column:1;color:#e2eaf1;font-size:12px;line-height:1.45}
+.gwHomeContentCaption>b{grid-column:2;grid-row:1/3;align-self:center;color:#fff;font-size:25px;font-weight:400}
+.gwHomeContentCard:focus-visible{outline:3px solid #2c86d2;outline-offset:3px}
+.gwHomeNewsHead{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.gwHomeNewsHead p{margin-bottom:0}
+.gwHomeNews .gwNewsTabs{padding:14px 18px 0;margin:0;gap:7px}
+.gwHomeNews .gwNewsTabs button{min-width:96px;border-radius:8px 8px 0 0}
+.gwHomeNews .gwNewsPanel{margin:0 18px 17px;padding:17px 18px;border:1px solid #e0e9f1;border-radius:0 9px 9px 9px;background:#f8fbfe}
+.gwHomeNews .gwNewsPanel h3{margin:7px 0;font-size:17px;color:#1a3d5d}
+.gwHomeNews .gwNewsPanel p{margin:0 0 10px;font-size:14px}
+@media(max-width:900px){
+ .gwServerInfoGrid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:13px}
+ .gwServerInfoItem:nth-child(2){border-right:0}
+ .gwHomeContentGrid{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:560px){
+ .gwHomeRefresh{width:calc(100% - 24px);margin-top:14px}
+ .gwHomePanel{margin-top:13px;border-radius:12px}
+ .gwHomePanelHead{padding:14px 15px}
+ .gwHomePanelHead h2{font-size:19px}
+ .gwServerInfoGrid{padding:13px 7px 10px}
+ .gwServerInfoItem{padding:3px 10px}
+ .gwServerInfoItem strong{font-size:15px}
+ .gwServerContact{padding:11px 15px}
+ .gwHomeContentGrid{gap:9px;padding:10px}
+ .gwHomeContentCard{aspect-ratio:1/1}
+ .gwHomeContentCaption{padding:10px}
+ .gwHomeContentCaption strong{font-size:15px}
+ .gwHomeContentCaption small{font-size:11px}
+ .gwHomeNewsHead{align-items:flex-start}
+ .gwHomeNewsHead>a{white-space:nowrap;font-size:12px}
+ .gwHomeNews .gwNewsTabs{padding:12px 12px 0}
+ .gwHomeNews .gwNewsTabs button{min-width:0;flex:1;padding:9px 6px;font-size:13px}
+ .gwHomeNews .gwNewsPanel{margin:0 12px 13px;padding:14px}
+}
