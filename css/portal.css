@@ -220,3 +220,72 @@
  .gwHome .gwNewsTabs button{font-size:15px;min-height:44px}
  .gwHome .gwBossSection{padding:16px}
 }
+
+
+/* Homepage readability refresh: clearer order, contrast and less visual crowding */
+.gwHome{max-width:1180px}
+.gwHome .gwHomeIntro{padding:24px 30px!important}
+.gwHome .gwQuickCards{margin:18px 0 24px;gap:14px}
+.gwHome .gwQuickCards .gwQuickCard{min-height:94px;padding:17px 18px;border-radius:12px;box-shadow:0 2px 8px rgba(16,57,96,.06)}
+.gwHome .gwQuickCards .gwQuickIcon{width:46px;height:46px;font-size:22px}
+.gwHome .gwTwo{margin:22px 0 30px;gap:18px;align-items:stretch}
+.gwHome .gwTwo>.gwCard{padding:22px 24px;border-radius:12px;box-shadow:0 2px 9px rgba(16,57,96,.045)}
+.gwHome .gwTwo>.gwCard>h2{font-size:23px;margin-bottom:14px;padding-bottom:11px;border-bottom:2px solid #e5edf5}
+.gwHome .gwNewsTabs{gap:9px;margin:14px 0}
+.gwHome .gwNewsTabs button{min-height:46px;padding:10px 18px;font-size:16px;border-radius:8px}
+.gwHome .gwNewsPanel{min-height:165px;padding:20px;background:#f8fbff;border:1px solid #d7e3ef}
+.gwHome .gwNewsPanel h3{font-size:19px;line-height:1.5;color:#193b5c}
+.gwHome .gwNewsPanel p{font-size:16px;line-height:1.8;color:#455f78}
+.gwHome .gwBossIntro{font-size:15px;margin-bottom:13px}
+.gwHome .gwBossGroups{gap:12px}
+.gwHome .gwBossGroup{padding:13px;background:#fafcff}
+.gwHome .gwBossGroupHead{align-items:flex-start;flex-direction:column;gap:6px}
+.gwHome .gwBossGroupHead h3{font-size:18px}
+.gwHome .gwBossGroupHead>a{font-size:14px}
+.gwHome .gwBossGroup .gwBossRow{min-height:70px;padding:8px;gap:10px}
+.gwHome .gwBossGroup .gwBossRow img{width:48px;height:48px}
+.gwHome .gwBossGroup .gwBossRow strong{font-size:16px}
+.gwHome .gwBossGroup .gwBossRow small{font-size:13px;line-height:1.5}
+.gwHome .gwHuntSection{margin:28px 0 34px;padding:22px 24px;border:1px solid #dbe6f0;border-radius:12px;background:#fff;box-shadow:0 2px 9px rgba(16,57,96,.04)}
+.gwHome .gwHuntSection .gwHeading{margin:0 0 16px}
+.gwHome .gwHuntIntro{font-size:16px;color:#455f78}
+.gwHome .gwHuntCards .gwHuntCard{border-radius:11px;box-shadow:none}
+.gwHome .gwHuntCards .gwHuntCard>img{height:165px}
+.gwHome .gwHuntCardBody{padding:16px}
+.gwHome .gwHuntCardBody>strong{font-size:19px}
+.gwHome .gwHuntReward{font-size:15px;color:#455f78}
+.gwHome .gwHuntAction{font-size:15px}
+@media(max-width:760px){
+ .gwHome .gwHomeIntro{padding:20px!important}
+ .gwHome .gwTwo{grid-template-columns:1fr;gap:14px;margin:18px 0 24px}
+ .gwHome .gwTwo>.gwCard{padding:18px}
+ .gwHome .gwBossGroups{grid-template-columns:1fr}
+ .gwHome .gwHuntSection{padding:18px;margin:22px 0 28px}
+}
+@media(max-width:480px){
+ .gwHome .gwQuickCards .gwQuickCard{min-height:78px;padding:13px}
+ .gwHome .gwNewsPanel{min-height:0;padding:16px}
+ .gwHome .gwNewsPanel h3{font-size:18px}
+ .gwHome .gwNewsPanel p{font-size:15px}
+ .gwHome .gwHuntCards .gwHuntCard>img{height:175px}
+}
+
+
+/* Homepage phase 8: keep the landing page focused on live server information */
+.gwHome{max-width:1180px}
+.gwHome .gwCover{margin-bottom:26px}
+.gwHome .gwTwo{margin:24px 0 34px;gap:20px;align-items:stretch}
+.gwHome .gwTwo>.gwCard{padding:24px;border:1px solid #d9e5f0;border-radius:13px;background:#fff;box-shadow:0 3px 12px rgba(16,57,96,.045)}
+.gwHome .gwTwo>.gwCard>h2{font-size:24px;line-height:1.4;margin:0 0 16px;padding-bottom:12px;border-bottom:2px solid #e5edf5;color:#173b60}
+.gwHome .gwNewsPanel{min-height:180px;padding:22px;background:#f8fbff}
+.gwHome .gwNewsPanel h3{font-size:20px;line-height:1.5}
+.gwHome .gwNewsPanel p{font-size:16px;line-height:1.8}
+.gwHome .gwBossSection{padding:24px}
+.gwHome .gwBossGroup{padding:16px}
+.gwHome .gwBossGroup .gwBossRow{min-height:76px}
+@media(max-width:760px){
+ .gwHome .gwCover{margin-bottom:18px}
+ .gwHome .gwTwo{grid-template-columns:1fr;gap:16px;margin:18px 0 28px}
+ .gwHome .gwTwo>.gwCard{padding:18px}
+ .gwHome .gwBossGroups{grid-template-columns:1fr}
+}

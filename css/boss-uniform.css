@@ -39,3 +39,9 @@
     font-size:.8em;
   }
 }
+
+
+/* Show every boss drop item immediately; remove the old five-item preview behavior. */
+.boss-drop-details.has-drop-preview:not(.drops-expanded) .boss-drop-list > li,
+.boss-drop-details .boss-drop-list > li {display:list-item!important;}
+.boss-drop-more {display:none!important;}
