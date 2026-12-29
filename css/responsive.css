@@ -6,7 +6,7 @@
 
 @media(max-width:1200px){.nav-link{padding:0 9px;font-size:14px}.brand{min-width:180px}.download-btn{padding:12px 16px}}
 
-@media(max-width:760px){.nav{display:none;order:5;width:100%;flex-direction:column;gap:0;align-items:stretch}.nav-item{height:auto;display:block}.nav-link{height:46px;justify-content:center;border-bottom:1px solid #e5f0ff;padding:0}.dropdown-menu{position:static;transform:none;display:block;box-shadow:none;border:0;border-radius:0;background:#f6fbff;padding:4px 0;min-width:0}.dropdown-menu:before{display:none}.dropdown-menu a{text-align:center;border-radius:0;padding:10px 12px;font-size:13px}.menu-open .nav{display:flex}}
+@media(max-width:760px){.nav-item{height:auto;display:block}.nav-link{height:46px;justify-content:center;border-bottom:1px solid #e5f0ff;padding:0}.dropdown-menu{position:static;transform:none;display:block;box-shadow:none;border:0;border-radius:0;background:#f6fbff;padding:4px 0;min-width:0}.dropdown-menu:before{display:none}.dropdown-menu a{text-align:center;border-radius:0;padding:10px 12px;font-size:13px}.menu-open .nav{display:flex}}
 
 @media(max-width:900px){.hunt-grid,.category-grid{grid-template-columns:1fr}.hunt-card{grid-template-columns:1fr}.hunt-thumb{min-height:130px}.hunt-body dl div{grid-template-columns:1fr;gap:4px}}
 

@@ -258,8 +258,8 @@
 @media(max-width:760px){
  .gwHome .gwHomeIntro{padding:20px!important}
  .gwHome .gwTwo{grid-template-columns:1fr;gap:14px;margin:18px 0 24px}
- .gwHome .gwTwo>.gwCard{padding:18px}
- .gwHome .gwBossGroups{grid-template-columns:1fr}
+ 
+ 
  .gwHome .gwHuntSection{padding:18px;margin:22px 0 28px}
 }
 @media(max-width:480px){
@@ -272,7 +272,7 @@
 
 
 /* Homepage phase 8: keep the landing page focused on live server information */
-.gwHome{max-width:1180px}
+
 .gwHome .gwCover{margin-bottom:26px}
 .gwHome .gwTwo{margin:24px 0 34px;gap:20px;align-items:stretch}
 .gwHome .gwTwo>.gwCard{padding:24px;border:1px solid #d9e5f0;border-radius:13px;background:#fff;box-shadow:0 3px 12px rgba(16,57,96,.045)}
@@ -286,8 +286,8 @@
 @media(max-width:760px){
  .gwHome .gwCover{margin-bottom:18px}
  .gwHome .gwTwo{grid-template-columns:1fr;gap:16px;margin:18px 0 28px}
- .gwHome .gwTwo>.gwCard{padding:18px}
- .gwHome .gwBossGroups{grid-template-columns:1fr}
+ 
+ 
 }
 
 
