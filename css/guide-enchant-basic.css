@@ -1,0 +1,15 @@
+/* Basic enchant guide */
+.geb-wrap{max-width:940px;padding-bottom:38px}
+.geb-panel,.geb-note,.geb-next{margin:18px 0;padding:20px 22px;border:1px solid #dce6ef;border-radius:12px;background:#fff}
+.geb-panel h2,.geb-next h2{margin:0 0 9px;color:#173b5d;font-size:21px}
+.geb-panel p,.geb-next p{margin:0;color:#52687c;font-size:15px;line-height:1.8}
+.geb-panel p strong{color:#1768ad}
+.geb-flow{display:flex;align-items:center;justify-content:center;gap:12px;margin-top:18px;padding:15px 12px;border-radius:9px;background:#f3f7fb}
+.geb-flow span{padding:10px 12px;border:1px solid #dce6ef;border-radius:7px;background:#fff;color:#244b6b;text-align:center;font-size:14px;font-weight:700}
+.geb-flow b{color:#7b91a4}
+.geb-note{border-color:#eadbbd;background:#fff9ed}
+.geb-note strong{color:#936414;font-size:17px}
+.geb-note p{margin:6px 0 0;color:#73551e;font-size:14px;line-height:1.7}
+.geb-next{border-left:4px solid #1768ad;background:#f6faff}
+.geb-next a{display:inline-block;margin-top:12px;color:#1768ad;font-size:14px;font-weight:800;text-decoration:none}
+@media(max-width:620px){.geb-panel,.geb-note,.geb-next{padding:16px}.geb-flow{flex-direction:column;gap:7px}.geb-flow b{transform:rotate(90deg)}.geb-flow span{width:100%}}

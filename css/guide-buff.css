@@ -1,0 +1,8 @@
+/* Experience and Adena buff guide */
+.gbf-wrap{max-width:940px;padding-bottom:38px}
+.gbf-panel{margin:18px 0;padding:20px 22px;border:1px solid #dce6ef;border-radius:12px;background:#fff}
+.gbf-panel h2{margin:0;color:#173b5d;font-size:21px}
+.gbf-panel p{margin:7px 0 0;color:#52687c;font-size:15px;line-height:1.75}
+.gbf-pending{margin-top:14px;padding:13px;border:1px dashed #cbd8e3;border-radius:8px;background:#f8fafc;color:#77899a;text-align:center;font-size:14px}
+.gbf-note{padding:12px 15px;border-radius:7px;background:#fff9ed;color:#76571e;font-size:13px;line-height:1.7}
+@media(max-width:620px){.gbf-panel{padding:16px}.gbf-panel h2{font-size:19px}}

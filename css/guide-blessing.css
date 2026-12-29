@@ -1,0 +1,21 @@
+/* Blessing application guide */
+.gb-wrap{max-width:940px;padding-bottom:38px}
+.gb-panel,.gb-note,.gb-next{margin:18px 0;padding:20px 22px;border:1px solid #dce6ef;border-radius:12px;background:#fff}
+.gb-panel h2,.gb-next h2{margin:0 0 14px;color:#173b5d;font-size:21px}
+.gb-targets{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.gb-targets article{padding:17px;border:1px solid #e5edf3;border-radius:10px;background:#f9fbfd}
+.gb-symbol{display:block;margin-bottom:8px;color:#1768ad;font-size:25px}
+.gb-targets strong{color:#173b5d;font-size:17px}
+.gb-targets p,.gb-next p{margin:6px 0 0;color:#52687c;font-size:15px;line-height:1.75}
+.gb-steps{list-style:none;counter-reset:step;margin:0;padding:0}
+.gb-steps li{position:relative;counter-increment:step;padding:12px 10px 12px 48px;border-bottom:1px solid #e8eef3}
+.gb-steps li:last-child{border-bottom:0}
+.gb-steps li:before{content:counter(step);position:absolute;left:4px;top:12px;display:grid;place-items:center;width:29px;height:29px;border-radius:50%;background:#eaf3fb;color:#1768ad;font-weight:800}
+.gb-steps strong{color:#173b5d;font-size:16px}
+.gb-steps p{margin:4px 0 0;color:#52687c;font-size:14px;line-height:1.7}
+.gb-note{border-color:#eadbbd;background:#fff9ed}
+.gb-note strong{color:#936414;font-size:17px}
+.gb-note p{margin:6px 0 0;color:#73551e;font-size:14px;line-height:1.7}
+.gb-next{border-left:4px solid #1768ad;background:#f6faff}
+.gb-next a{display:inline-block;margin-top:12px;color:#1768ad;font-size:14px;font-weight:800;text-decoration:none}
+@media(max-width:620px){.gb-panel,.gb-note,.gb-next{padding:16px}.gb-targets{grid-template-columns:1fr}}

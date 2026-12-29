@@ -1,0 +1,11 @@
+/* Compact character reference guide */
+.gc-wrap{max-width:980px;padding-bottom:38px}
+.gc-section{margin:18px 0;padding:20px 22px;border:1px solid #dce6ef;border-radius:12px;background:#fff}
+.gc-section h2{margin:0 0 14px;color:#173b5d;font-size:21px}
+.gc-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gc-list article,.gc-two article{padding:14px;border:1px solid #e5edf3;border-radius:9px;background:#f9fbfd}
+.gc-list strong,.gc-two strong{display:block;margin-bottom:5px;color:#1768ad;font-size:16px}
+.gc-list p,.gc-two p,.gc-description{margin:0;color:#50677c;font-size:15px;line-height:1.75}
+.gc-two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.gc-caution{margin:14px 2px;padding:13px 15px;border-left:4px solid #d3a24e;border-radius:6px;background:#fff9ed;color:#73551e;font-size:13px;line-height:1.7}
+@media(max-width:620px){.gc-section{padding:16px}.gc-list,.gc-two{grid-template-columns:1fr}.gc-section h2{font-size:19px}}

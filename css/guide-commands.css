@@ -1,0 +1,10 @@
+/* Compact command reference */
+.gcmd-wrap{max-width:940px;padding-bottom:38px}
+.gcmd-intro,.gcmd-section{margin:18px 0;padding:20px 22px;border:1px solid #dce6ef;border-radius:12px;background:#fff}
+.gcmd-intro{border-left:4px solid #1768ad;background:#f5f9fd}
+.gcmd-intro strong{color:#17466c;font-size:17px}
+.gcmd-intro p,.gcmd-section p{margin:6px 0 0;color:#52687c;font-size:15px;line-height:1.75}
+.gcmd-section h2{margin:0;color:#173b5d;font-size:21px}
+.gcmd-empty{margin-top:13px;padding:15px;border:1px dashed #cbd8e3;border-radius:8px;background:#f8fafc;color:#77899a;text-align:center;font-size:14px}
+.gcmd-note{padding:12px 15px;border-radius:7px;background:#fff9ed;color:#76571e;font-size:13px;line-height:1.7}
+@media(max-width:620px){.gcmd-intro,.gcmd-section{padding:16px}.gcmd-section h2{font-size:19px}}

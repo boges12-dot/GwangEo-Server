@@ -19,3 +19,8 @@
 .gw-class-links a{padding:10px 14px;border-radius:8px;background:#edf4fa;color:#1768ad;font-size:14px;font-weight:800;text-decoration:none}
 .gw-class-note{max-width:900px;margin:12px auto 30px;padding:12px 15px;border-radius:8px;background:#fff8e9;color:#76551b;font-size:14px;line-height:1.7}
 @media(max-width:600px){.gw-class-tabs{gap:5px}.gw-class-tabs button{padding:11px 4px;font-size:14px}.gw-class-panel{padding:18px}.gw-growth-list li{padding-right:2px}.gw-growth-list li strong{font-size:16px}}
+
+.gw-growth-shortcut{max-width:900px;margin:18px auto 34px;padding:18px 20px;border:1px solid #dbe5ee;border-left:4px solid #1768ad;border-radius:10px;background:#f6faff}
+.gw-growth-shortcut h2{margin:0 0 7px;color:#173b5d;font-size:19px}
+.gw-growth-shortcut p{margin:0;color:#52687c;font-size:14px;line-height:1.8}
+.gw-growth-shortcut a{display:inline-block;margin-top:10px;color:#1768ad;font-size:14px;font-weight:800;text-decoration:none}

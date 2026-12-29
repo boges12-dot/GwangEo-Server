@@ -1,45 +1,87 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1"/>
+<title>클래스별 육성 | 광어 서버</title>
+<meta name="description" content="광어 서버의 기본 생성 4개 클래스 안내"/>
+<link href="../css/style.css" rel="stylesheet"/>
+<link href="../css/portal.css" rel="stylesheet"/>
+<link href="../css/category-tabs.css?v=1" rel="stylesheet"/>
+<link href="../css/guide-compact.css?v=2" rel="stylesheet"/>
+</head>
+<body><header class="site-header">
+<a aria-label="광어 서버 홈" class="brand" href="../index.html"><span class="brand-title">광어 서버</span><span class="brand-sub">치열한 전투와 짜릿한 성장</span></a>
+<button type="button" aria-controls="siteNav" aria-expanded="false" aria-label="메뉴 열기" class="menu-toggle">☰</button>
+<nav id="siteNav" aria-label="주 메뉴" class="nav">
+<div class="nav-item"><a class="nav-link" href="about-info.html">서버소개</a></div>
+<div class="nav-item"><a class="nav-link" href="notice.html">서버소식</a></div>
+<div class="nav-item"><a aria-current="page" class="nav-link active" href="guide-index.html">가이드</a></div>
+<div class="nav-item"><a class="nav-link" href="item-class-prince.html">아이템</a></div>
+<div class="nav-item"><a class="nav-link" href="item-doll-stage1.html">마법인형</a></div>
+<div class="nav-item"><a class="nav-link" href="skill-lord.html">스킬 정보</a></div>
+<div class="nav-item"><a class="nav-link" href="hunting-low.html">사냥터</a></div>
+<div class="nav-item"><a class="nav-link" href="boss-field.html">보스</a></div>
+<div class="nav-item"><a class="nav-link" href="download.html">고객지원</a></div>
+</nav></header>
 <main class="gw">
-<nav aria-label="가이드 하위 메뉴" class="gw-category-tabs"><a href="guide-beginner.html">장비 성장 가이드</a><a aria-current="page" class="is-current" href="class-guide.html">클래스별 육성</a></nav>
-<section class="gwTitle"><small>CLASS GUIDE</small><h1>클래스별 육성</h1><p>플레이할 클래스를 선택해 기본 육성 방향과 장비 정보를 확인하세요.</p></section>
+<nav aria-label="가이드 하위 메뉴" class="gw-category-tabs">
+<a href="guide-index.html">가이드 홈</a>
+<a href="guide-beginner.html">장비 성장 가이드</a>
+<a aria-current="page" class="is-current" href="class-guide.html">클래스별 육성</a>
+</nav>
+<section class="gwTitle">
+<small>CLASS GUIDE</small>
+<h1>클래스별 육성</h1>
+<p>기본 생성 클래스 4종을 선택해 클래스별 특징과 관련 정보를 확인하세요.</p>
+</section>
 <section class="gw-class-simple">
 <div class="gw-class-tabs" role="tablist" aria-label="클래스 선택">
-<button type="button" role="tab" aria-selected="true" aria-controls="gwClassPanel" data-class="lord">군주</button>
-<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" data-class="knight">기사</button>
-<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" data-class="elf">요정</button>
-<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" data-class="mage">마법사</button>
+<button type="button" role="tab" aria-selected="true" aria-controls="gwClassPanel" id="tab-lord" data-class="lord">군주</button>
+<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" id="tab-knight" data-class="knight">기사</button>
+<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" id="tab-elf" data-class="elf">요정</button>
+<button type="button" role="tab" aria-selected="false" aria-controls="gwClassPanel" id="tab-mage" data-class="mage">마법사</button>
 </div>
-<div class="gw-class-panel" id="gwClassPanel" role="tabpanel" aria-live="polite">
-<small id="gwClassStat">초기 추천 능력치 · STR</small><h2 id="gwClassName">군주</h2>
-<p id="gwClassDesc">한손검과 방패를 중심으로 시작하세요. 생존력을 보완하면서 근거리 명중과 HP를 함께 살펴보세요.</p>
-<div class="gw-class-links"><a id="gwClassItems" href="item-class-prince.html">군주 아이템 보기 →</a><a id="gwClassSkills" href="skill-lord.html">군주 스킬 보기 →</a></div>
+<div class="gw-class-panel" id="gwClassPanel" role="tabpanel" aria-live="polite" aria-labelledby="tab-lord">
+<small id="gwClassType">기본 생성 클래스</small>
+<h2 id="gwClassName">군주</h2>
+<p id="gwClassDesc">군주는 혈맹을 이끌 수 있는 클래스입니다. 클래스에 맞는 장비와 스킬 정보를 확인해 육성 방향을 정하세요.</p>
+<div class="gw-class-links">
+<a id="gwClassItems" href="item-class-prince.html">군주 아이템 보기 →</a>
+<a id="gwClassSkills" href="skill-lord.html">군주 스킬 보기 →</a>
+</div>
 </div>
 </section>
-<p class="gw-class-note">※ 다크엘프는 기본 생성 클래스가 아니며, 마을에서 다크엘프 변경권을 구매해 변경할 수 있습니다.</p>
+<p class="gw-class-note">다크엘프는 기본 생성 클래스 4종에 포함되지 않습니다. 마을에서 다크엘프 변경권을 구매한 뒤 클래스를 변경할 수 있습니다.</p>
+<section class="gw-growth-shortcut">
+<h2>공통 장비 성장 순서</h2>
+<p>신규 지원 상자 개봉 → 초보자 장비 착용 → 기란 던전 1~4층에서 1차 장비 획득 → 일반 인챈트 → 축복 부여</p>
+<a href="guide-beginner.html">장비 성장 가이드 보기 →</a>
+</section>
 </main>
-<footer class="footer">
-<div class="container footer-inner footer-simple">Copyright © 2026 광어 서버</div>
-</footer>
+<footer class="footer"><div class="container footer-inner footer-simple">Copyright © 2026 광어 서버</div></footer>
 <script src="../js/main.js"></script>
-<script src="../js/portal-ui.js"></script></body>
-</html>
-
-<script src="../js/main.js"></script><script src="../js/portal-ui.js"></script>
+<script src="../js/portal-ui.js"></script>
 <script>
 (function(){
 const data={
-lord:{name:'군주',stat:'초기 추천 능력치 · STR',desc:'한손검과 방패를 중심으로 시작하세요. 생존력을 보완하면서 근거리 명중과 HP를 함께 살펴보세요.',items:'item-class-prince.html',skills:'skill-lord.html'},
-knight:{name:'기사',stat:'초기 추천 능력치 · STR',desc:'검을 중심으로 근접 전투에 집중하세요. 사냥 중 명중과 생존력을 확인하며 장비를 단계적으로 강화하세요.',items:'item-class-knight.html',skills:'skill-knight.html'},
-elf:{name:'요정',stat:'초기 추천 능력치 · DEX',desc:'활을 중심으로 원거리 공격을 활용하세요. 원거리 명중을 먼저 확인하고 이후 원거리 대미지와 생존력을 보완하세요.',items:'item-class-elf.html',skills:'skill-elf.html'},
-mage:{name:'마법사',stat:'초기 추천 능력치 · INT',desc:'지팡이와 마법을 중심으로 육성하세요. MP 회복과 마법 관련 능력치를 함께 확인하며 장비를 맞추세요.',items:'item-class-mage.html',skills:'skill-mage.html'}
+lord:{name:'군주',desc:'혈맹을 이끌 수 있는 클래스입니다. 군주 전용 장비와 스킬 정보를 확인하세요.',items:'item-class-prince.html',skills:'skill-lord.html'},
+knight:{name:'기사',desc:'근거리 전투를 중심으로 하는 클래스입니다. 기사 장비와 스킬 정보를 확인하세요.',items:'item-class-knight.html',skills:'skill-knight.html'},
+elf:{name:'요정',desc:'활과 정령 마법 등 다양한 전투 방식을 활용하는 클래스입니다. 요정 장비와 스킬 정보를 확인하세요.',items:'item-class-elf.html',skills:'skill-elf.html'},
+mage:{name:'마법사',desc:'공격 및 보조 마법을 활용하는 클래스입니다. 마법사 장비와 스킬 정보를 확인하세요.',items:'item-class-mage.html',skills:'skill-mage.html'}
 };
 const buttons=[...document.querySelectorAll('[data-class]')];
 buttons.forEach(btn=>btn.addEventListener('click',()=>{
-const d=data[btn.dataset.class];buttons.forEach(b=>b.setAttribute('aria-selected',String(b===btn)));
+const d=data[btn.dataset.class];
+buttons.forEach(b=>b.setAttribute('aria-selected',String(b===btn)));
+document.getElementById('gwClassPanel').setAttribute('aria-labelledby',btn.id);
 document.getElementById('gwClassName').textContent=d.name;
-document.getElementById('gwClassStat').textContent=d.stat;
 document.getElementById('gwClassDesc').textContent=d.desc;
-const items=document.getElementById('gwClassItems');items.href=d.items;items.textContent=d.name+' 아이템 보기 →';
-const skills=document.getElementById('gwClassSkills');skills.href=d.skills;skills.textContent=d.name+' 스킬 보기 →';
+const items=document.getElementById('gwClassItems');
+items.href=d.items;items.textContent=d.name+' 아이템 보기 →';
+const skills=document.getElementById('gwClassSkills');
+skills.href=d.skills;skills.textContent=d.name+' 스킬 보기 →';
 }));
 })();
-</script></body></html>
+</script>
+</body></html>

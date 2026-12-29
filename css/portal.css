@@ -136,7 +136,7 @@
 .gwHome .gwNewsTabs{display:flex;gap:8px;flex-wrap:wrap;margin:12px 0 14px}
 .gwHome .gwNewsTabs button{appearance:none;border:1px solid #d4e4f3;background:#f1f6fc;color:#345675;border-radius:9px;padding:9px 15px;font:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:background .15s ease,color .15s ease,border-color .15s ease}
 .gwHome .gwNewsTabs button[aria-pressed=true]{background:#075eb7;border-color:#075eb7;color:#fff;box-shadow:0 3px 9px rgba(7,94,183,.18)}
-.gwHome .gwNewsTabs button:focus-visible{outline:3px solid #f2bd45;outline-offset:2px}
+
 .gwHome .gwNewsPanel{min-height:154px;padding:17px 18px;border:1px solid #dce8f4;border-radius:12px;background:linear-gradient(135deg,#fff,#f7faff)}
 .gwHome .gwNewsLabel{display:inline-block;margin-bottom:8px;padding:4px 9px;border-radius:20px;background:#e8f2fd;color:#075eb7;font-size:11px;font-weight:900}
 .gwHome .gwNewsPanel h3{margin:0 0 7px;color:#173b60;font-size:17px}
@@ -200,7 +200,7 @@
 .gwHome .gwNewsPanel{border-color:var(--home-line);border-radius:12px}
 .gwHome .gwBossSection{background:#fff}
 .gwHome .gwBossGroup{background:#f7faff}
-.gwHome a:focus-visible,.gwHome button:focus-visible{outline:3px solid #e5a927;outline-offset:3px}
+
 .gwHome .gwBossGroupHead>a,.gwHome .gwHeading>a,.gwHome .gwNewsPanel>a{font-size:15px}
 .footer .footer-simple{font-size:14px;line-height:1.8;padding-top:22px;padding-bottom:22px;color:#d9e4ef}
 @media(max-width:760px){
@@ -288,4 +288,19 @@
  .gwHome .gwTwo{grid-template-columns:1fr;gap:16px;margin:18px 0 28px}
  .gwHome .gwTwo>.gwCard{padding:18px}
  .gwHome .gwBossGroups{grid-template-columns:1fr}
+}
+
+
+/* Readability refinement for everyday visitors */
+body{font-size:16px;line-height:1.65}
+main p{line-height:1.75}
+.gwTitle p,.gw-title p{line-height:1.75}
+.nav-link{min-height:44px}
+.gh-card strong{line-height:1.45}
+.gh-card small{line-height:1.65}
+@media(max-width:760px){
+  body{font-size:16px}
+  .site-header{padding-inline:14px!important}
+  .site-header .nav .nav-link{min-height:48px;font-size:15px!important;padding-inline:12px!important}
+  main p{line-height:1.8}
 }
