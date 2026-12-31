@@ -1,0 +1,70 @@
+
+/* Option chip layout: presentation only; item/game values remain unchanged. */
+.class-item-option-empty {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px;
+}
+.class-item-option-empty > strong {
+  display: block;
+  flex: 0 0 100%;
+  margin: 0 0 2px;
+}
+.class-item-option-empty > p {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  padding: 7px 10px;
+  border: 1px solid rgba(91, 117, 145, .22);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .58);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.class-item-option-empty > p > b {
+  color: #536b83;
+  font-weight: 700;
+}
+.doll-card .item-info-body {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 7px;
+}
+.doll-card .item-info-body > p {
+  display: inline-flex;
+  flex: 0 1 auto;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 5px;
+  box-sizing: border-box;
+  max-width: 100%;
+  margin: 0;
+  padding: 7px 10px;
+  border: 1px solid rgba(91, 117, 145, .22);
+  border-radius: 8px;
+  background: rgba(255, 255, 255, .58);
+  line-height: 1.55;
+  overflow-wrap: anywhere;
+}
+.doll-card .item-info-body > p > b {
+  color: #536b83;
+  font-weight: 700;
+}
+@media (max-width: 640px) {
+  .class-item-option-empty,
+  .doll-card .item-info-body {
+    gap: 6px;
+  }
+  .class-item-option-empty > p,
+  .doll-card .item-info-body > p {
+    padding: 6px 8px;
+    font-size: .94em;
+  }
+}
