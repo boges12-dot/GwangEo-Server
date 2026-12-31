@@ -1,0 +1,33 @@
+/* Class skill pages only: consistent 3x pixel scaling of 32x32 icons. */
+.skill-table td:first-child > img.gw-skill-icon {
+  display: block !important;
+  width: 96px !important;
+  height: 96px !important;
+  min-width: 96px !important;
+  min-height: 96px !important;
+  max-width: 96px !important;
+  max-height: 96px !important;
+  object-fit: contain !important;
+  object-position: center !important;
+  padding: 0 !important;
+  margin: auto !important;
+  box-sizing: border-box !important;
+  flex: none !important;
+}
+.skill-table td:first-child > img.gw-skill-icon-native {
+  image-rendering: pixelated;
+}
+@media (max-width: 600px) {
+  .skill-table td:first-child > img.gw-skill-icon {
+    width: 48px !important;
+    height: 48px !important;
+    min-width: 48px !important;
+    min-height: 48px !important;
+    max-width: 48px !important;
+    max-height: 48px !important;
+  }
+  .skill-table th:first-child, .skill-table td:first-child {
+    width: 60px !important;
+    min-width: 60px !important;
+  }
+}
