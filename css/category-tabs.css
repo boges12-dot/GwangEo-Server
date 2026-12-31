@@ -10,3 +10,12 @@ main.gw>.gw-category-tabs{width:100%;margin-top:0;}
 
 
 .site-header .nav-link::after{display:none!important;}
+
+
+/* Item category tabs should scroll away with the document, not remain pinned. */
+main .gw-category-tabs,
+main.gw .gw-category-tabs {
+  position: static !important;
+  top: auto !important;
+  z-index: auto !important;
+}
