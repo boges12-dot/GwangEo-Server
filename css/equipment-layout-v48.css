@@ -1,0 +1,13 @@
+/* Equipment detail layout: desktop 120px, mobile 96px; preserve image aspect ratio. */
+html body .class-items-page {--gear-icon:120px;--gear-slot:142px;}
+html body .class-items-page .class-item-card > .class-item-detail:not(.variant-detail),
+html body .class-items-page .class-item-card .class-item-variant > .uniform-variant-row {grid-template-columns:var(--gear-slot) minmax(0,1fr)!important;}
+html body .class-items-page .class-item-card :is(.class-item-image-restored,.class-item-image-empty,.uniform-variant-image) {width:var(--gear-slot)!important;min-width:var(--gear-slot)!important;max-width:var(--gear-slot)!important;height:var(--gear-slot)!important;min-height:var(--gear-slot)!important;max-height:var(--gear-slot)!important;padding:8px!important;box-sizing:border-box!important;display:flex!important;align-items:center!important;justify-content:center!important;}
+html body .class-items-page .class-item-card :is(.class-item-image-restored,.class-item-image-empty,.uniform-variant-image) img {width:var(--gear-icon)!important;min-width:var(--gear-icon)!important;max-width:var(--gear-icon)!important;height:var(--gear-icon)!important;min-height:var(--gear-icon)!important;max-height:var(--gear-icon)!important;object-fit:contain!important;object-position:center!important;flex:none!important;padding:0!important;margin:0!important;box-sizing:border-box!important;}
+html body .class-items-page .class-item-card :is(.class-item-option-empty,.uniform-variant-options) {min-width:0!important;max-width:100%!important;box-sizing:border-box!important;overflow-wrap:anywhere!important;}
+@media(max-width:640px){html body .class-items-page {--gear-icon:96px;--gear-slot:114px;}}
+@media(max-width:360px){html body .class-items-page {--gear-icon:80px;--gear-slot:98px;}}
+/* Set overview retains its compact presentation. */
+.gwGear > .gwEquip {min-width:0;align-items:center;overflow-wrap:anywhere;}
+.gwGear > .gwEquip > img {width:42px;height:42px;object-fit:contain;flex:none;}
+.gwGear > .gwEquip > span {min-width:0;}

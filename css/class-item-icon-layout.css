@@ -1,0 +1,7 @@
+/* Shared class-item icon rules; preserves original cascade position. */
+
+html body img[data-uniform-item-icon="true"] {width:120px!important;height:120px!important;min-width:120px!important;min-height:120px!important;max-width:120px!important;max-height:120px!important;object-fit:contain!important;object-position:center!important;box-sizing:border-box!important;padding:0!important;display:block!important;margin:0 auto!important;flex:0 0 120px!important;}
+html body .class-items-page .class-item-card > .class-item-detail {grid-template-columns:142px minmax(0,1fr)!important;}
+html body .class-items-page .class-item-card > .class-item-detail > img[data-uniform-item-icon="true"] {width:120px!important;max-width:120px!important;height:120px!important;max-height:120px!important;margin:0 auto!important;}
+html body .class-items-page .class-item-card .class-item-image-restored,html body .class-items-page .class-item-card .class-item-image-empty {width:142px!important;max-width:142px!important;height:142px!important;min-height:142px!important;padding:8px!important;}
+html body .item-img-placeholder {height:136px!important;min-height:136px!important;}

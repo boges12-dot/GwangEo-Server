@@ -1,0 +1,13 @@
+/* Stage 5: scoped image alignment */
+.gh-dungeon-layout > .gh-floor-gallery figure {display:flex;flex-direction:column;min-width:0}
+.gh-dungeon-layout > .gh-floor-gallery figure > img {width:100%;height:190px;max-height:none;object-fit:contain;object-position:center;box-sizing:border-box}
+.gh-dungeon-layout > .gh-floor-gallery figcaption {flex:1;overflow-wrap:anywhere}
+.gh-dungeon > .gh-drop .gh-drop-items li {box-sizing:border-box}
+.boss-drop-details > summary.boss-uniform-row {display:grid;grid-template-columns:128px minmax(0,1fr) max-content;align-items:center;gap:12px;min-height:160px;padding:10px 14px;box-sizing:border-box;list-style:none}
+.boss-drop-details > summary.boss-uniform-row > img {display:block;width:128px!important;height:128px!important;min-width:0!important;max-width:100%!important;object-fit:contain;object-position:center;margin:0!important}
+.boss-drop-details > summary.boss-uniform-row > strong {min-width:0;overflow-wrap:anywhere;text-align:center}
+.boss-drop-details > summary.boss-uniform-row > .drop-count {margin:0;white-space:nowrap}
+.boss-drop-details .boss-drop-list > li {min-width:0;overflow-wrap:anywhere}
+@media(max-width:700px){.gh-dungeon-layout > .gh-floor-gallery figure > img {height:160px}}
+@media(max-width:560px){.boss-drop-details > summary.boss-uniform-row {grid-template-columns:96px minmax(0,1fr);min-height:116px;gap:8px;padding:8px}.boss-drop-details > summary.boss-uniform-row > img {grid-column:1;grid-row:1 / 3;width:96px!important;height:96px!important}.boss-drop-details > summary.boss-uniform-row > strong {grid-column:2;grid-row:1;text-align:left}.boss-drop-details > summary.boss-uniform-row > .drop-count {grid-column:2;grid-row:2;justify-self:start}}
+@media(max-width:360px){.gh-dungeon-layout > .gh-floor-gallery:not(.gh-single-gallery){grid-template-columns:minmax(0,1fr)}}

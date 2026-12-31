@@ -1,0 +1,10 @@
+/* Magic doll cards only. Loaded after shared styles. */
+.item-info-grid.doll-grid {grid-template-columns:repeat(2,minmax(0,1fr));align-items:stretch;}
+html body .doll-grid > .doll-card.uniform-detail {--doll-icon:120px;--doll-slot:142px;grid-template-columns:var(--doll-slot) minmax(0,1fr)!important;align-items:start!important;align-content:start;min-width:0;}
+html body .doll-grid .doll-card > .item-img-placeholder {width:var(--doll-slot)!important;min-width:var(--doll-slot)!important;max-width:var(--doll-slot)!important;height:var(--doll-slot)!important;min-height:var(--doll-slot)!important;max-height:var(--doll-slot)!important;box-sizing:border-box!important;padding:10px!important;}
+html body .doll-grid .doll-card img[data-uniform-item-icon] {width:var(--doll-icon)!important;height:var(--doll-icon)!important;min-width:var(--doll-icon)!important;min-height:var(--doll-icon)!important;max-width:var(--doll-icon)!important;max-height:var(--doll-icon)!important;object-fit:contain!important;object-position:center!important;image-rendering:auto;}
+html body .doll-grid .doll-card > .item-info-body {min-width:0!important;min-height:var(--doll-slot);box-sizing:border-box;overflow-wrap:anywhere;text-align:left!important;}
+.doll-grid .doll-card .item-info-body p {line-height:1.55;}
+.doll-grid .doll-card::after {grid-column:1/-1;}
+@media(max-width:760px){.item-info-grid.doll-grid{grid-template-columns:minmax(0,1fr);}html body .doll-grid > .doll-card.uniform-detail{--doll-icon:96px;--doll-slot:114px;}html body .doll-grid .doll-card > .item-img-placeholder{padding:8px!important;}}
+@media(max-width:360px){html body .doll-grid > .doll-card.uniform-detail{--doll-icon:80px;--doll-slot:98px;gap:8px!important;}}
