@@ -31,3 +31,21 @@
     min-width: 60px !important;
   }
 }
+
+/* Class skill tables: scoped layout; preserve theme and original icon sizing. */
+.skill-content .skill-page { min-width: 0; overflow-x: auto; }
+.skill-content table.skill-table { width: 100%; min-width: 680px; table-layout: fixed; }
+.skill-content .skill-table th, .skill-content .skill-table td {
+  box-sizing: border-box; white-space: normal; overflow-wrap: anywhere;
+  vertical-align: middle;
+}
+.skill-content .skill-table th:nth-child(1), .skill-content .skill-table td:nth-child(1) { width: 124px; text-align: center; }
+.skill-content .skill-table th:nth-child(2), .skill-content .skill-table td:nth-child(2) { width: 17%; }
+.skill-content .skill-table th:nth-child(3), .skill-content .skill-table td:nth-child(3) { width: 12%; text-align: center; }
+.skill-content .skill-table th:nth-child(5), .skill-content .skill-table td:nth-child(5) { width: 20%; }
+.skill-content .skill-table td:nth-child(4), .skill-content .skill-table td:nth-child(5) { text-align: left; }
+@media (max-width: 600px) {
+  .skill-content table.skill-table { min-width: 560px; }
+  .skill-content .skill-table th, .skill-content .skill-table td { padding: 8px 6px; font-size: 13px; }
+  .skill-content .skill-table th:nth-child(1), .skill-content .skill-table td:nth-child(1) { width: 64px !important; min-width: 64px !important; }
+}

@@ -18,11 +18,6 @@ main .gh-dungeon[id],main details.boss-drop-details[id],main .class-item-card[id
  .site-header .nav .nav-link{font-size:14px!important;padding-inline:8px!important}
  .site-header .brand-sub{display:none}
 }
-@media(max-width:900px){
- .menu-open .site-header .nav{max-height:calc(100vh - 102px);max-height:calc(100dvh - 102px);overflow-y:auto;overscroll-behavior:contain}
- .site-header .nav .gw-search{order:-1;background:#edf7ff}
-}
-
 @media(max-width:1020px){
  .site-header{display:flex!important;align-items:center;justify-content:space-between;flex-wrap:nowrap!important;gap:8px!important;min-height:68px;height:auto!important;padding:10px 16px!important}
  .site-header .menu-toggle{display:block!important;margin-left:auto;min-width:42px;min-height:42px}
